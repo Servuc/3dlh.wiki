@@ -1,7 +1,16 @@
 # Welcome to the 3dlh wiki! #
 
+## Get project ##
+
+```
+cd /var/www
+chmod -R 777 ../www
+git clone https://github.com/Servuc/3dlh.git
+```
+
 ## Config Apache 2 ##
 
+In file : `/etc/apache2/sites-available/3dlh.conf` :+1: 
 ```
 <VirtualHost *:80>
 
@@ -26,3 +35,7 @@
       CustomLog ${APACHE_LOG_DIR}/access.log combined
 </VirtualHost>
 ```
+
+And execute : 
+
+̀`sudo a2ensite 3dlh;sudo service apache2 restart`
