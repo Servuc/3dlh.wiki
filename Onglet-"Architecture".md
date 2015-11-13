@@ -6,11 +6,13 @@ La maison de l'armateur est une maison d'architecte du 18ème siècle organisée
 
 Site regroupant la Scène Nationale 'Le Volcan' (Musique Danse et Théatre) et bibliothèque municipale Niemeyer.
 
-* Zone classée
+* Centre classée
 
- Constructions 'Auguste Perret' classées au patrimoine mondial de l'Unesco.
+ Quartier regroupant les constructions 'Auguste Perret' classées au patrimoine mondial de l'Unesco.
 
 * Hôtel de Ville
+
+Hôtel de ville du Havre et sa grande place.
 
 * Porte Océane
 
