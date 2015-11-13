@@ -8,7 +8,7 @@ Site regroupant la Scène Nationale 'Le Volcan' (Musique Danse et Théatre) et b
 
 * Centre classée
 
- Quartier regroupant les constructions 'Auguste Perret' classées au patrimoine mondial de l'Unesco.
+Quartier regroupant les constructions 'Auguste Perret' classées au patrimoine mondial de l'Unesco.
 
 * Hôtel de Ville
 
