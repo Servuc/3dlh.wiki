@@ -4,9 +4,9 @@ La cathédrale Notre-Dame du Havre est la principale église du diocèse du Havr
 
 * Eglise Saint Joseph
 
-L'église Saint-Joseph est un édifice emblématique du centre-ville reconstruit du Havre. C'est le premier monument que l'on voit en arrivant par la mer.
+L'église Saint-Joseph est un édifice emblématique du centre-ville reconstruit du Havre. C'est le premier monument que l'on voit en arrivant par la mer
 
 * Abbaye de Graville
 
-Abbaye du XIᵉ siècle qui abrite aujourd'hui un musée.
+Abbaye du XIᵉ siècle qui abrite aujourd'hui un musée
 
